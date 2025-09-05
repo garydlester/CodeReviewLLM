@@ -4,8 +4,8 @@ Scrape GitHub PR review comments for a user or organization.
 - Token is loaded from a local file: git_hub_token.txt (same folder as this script)
 - Supports: --owner-type user|org, --since-days N, --fetch-snippet, repo filters, etc.
 - Outputs JSON Lines (NDJSON) for easy processing.
-
-Tested on Windows with Python 3.10+.
+- python scrape_reviews.py --owner-type org --owner YourOrgName --since-days 730 --only-private --fetch-snippet --out org_reviews.jsonl
+- python scrape_reviews.py --owner-type user --owner YourGitHubUsername --since-days 365 --only-public --fetch-snippet --out my_reviews.jsonl
 """
 
 import os
